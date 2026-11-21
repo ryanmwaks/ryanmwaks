@@ -10,9 +10,17 @@
 ---
 
 ## About Me
-I’m an IT professional and passionate beginner developer exploring Python, Flask, web development, and automation. I love building practical solutions, improving processes, and learning new technologies to drive efficiency.  
+I’m an IT professional, technology enthusiast, and aspiring software developer passionate about building practical solutions that solve real-world problems.
 
-With hands-on experience in IT infrastructure, system management, and project coordination, I combine technical expertise with problem-solving skills to deliver results. I am actively working on contributing to open-source projects and enhancing my programming skills.
+With a background in enterprise IT infrastructure, systems administration, cybersecurity, data centre operations, and project coordination, I enjoy exploring how technology can improve efficiency, strengthen security, and transform business operations.
+
+I’m continuously developing my skills in Python, Flask, web development, APIs, and automation, while exploring emerging technologies across AI, cloud computing, IoT, and digital transformation.
+
+My interests extend to building solutions for enterprise environments, smart transport systems, infrastructure management, and process automation. I believe in combining practical industry experience with software development to turn operational challenges into scalable digital solutions.
+
+I’m also interested in open-source collaboration, knowledge sharing, and contributing to projects that create meaningful impact, particularly in Africa’s growing technology ecosystem.
+
+Always learning. Building practical solutions. Exploring what technology can make possible.
 
 ---
 
